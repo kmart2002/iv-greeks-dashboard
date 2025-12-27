@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+pydantic
+numpy
+scipy
+pandas
+yfinance
+python-dotenv
+pytest
+pytest-cov
+httpx
